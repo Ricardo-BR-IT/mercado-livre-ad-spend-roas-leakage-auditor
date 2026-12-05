@@ -1,0 +1,30 @@
+{
+  "slug": "mercado-livre-ad-spend-roas-leakage-auditor",
+  "name": "Mercado Livre Ad-Spend ROAS Leakage Auditor",
+  "platform": "apify",
+  "niche": "Apify Store • E-commerce Advertising Intelligence",
+  "pitch_summary": "Automates the reconciliation of Mercado Ads spend against actual net-margin per SKU by cross-referencing real-time campaign costs with organic vs. paid conversion attribution data. It identifies 'zombie' campaigns that drain margin on low-profit SKUs, preventing silent erosion of unit economics.",
+  "price_display": "$49/mo",
+  "actions": [
+    "sync_ads_performance_data",
+    "calculate_sku_net_margin",
+    "generate_leakage_report"
+  ],
+  "sample_payload": {
+    "seller_id": "ML-998273645",
+    "campaign_ids": [
+      "CMP-10293",
+      "CMP-88271"
+    ],
+    "target_roas_threshold": 4.5,
+    "include_logistics_costs": true,
+    "currency": "BRL",
+    "report_email": "finance@merchant.com"
+  },
+  "scopes": [
+    "mercado_libre_read_ads",
+    "mercado_libre_read_orders",
+    "apify_dataset_write"
+  ],
+  "payment_url": "https://buy.stripe.com/28E14p6818Gee8A47V9MZ2b"
+}
